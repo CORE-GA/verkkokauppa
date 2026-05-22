@@ -1,0 +1,438 @@
+/* General page styles */
+body {
+
+    margin: 0;
+
+    font-family: 'Roboto', sans-serif;
+
+    background-color: #ffffff;
+
+    min-height: 100vh; /* ensure full screen height */
+
+    display: flex;
+
+    flex-direction: column;
+
+}
+
+main{
+
+    flex: 1; /* makes main take remaining space */
+}
+
+/* ================= HEADER ================= */
+
+.header {
+
+    display: flex; /* enable flex layout */
+
+    justify-content: space-between; /* space between left and right elements */
+
+    align-items: center; /* vertical alignment */
+
+    padding: 20px;
+
+    background-color: #f5f5f5;
+}
+
+/* right navigation menu */
+.nav-right{
+
+    display: flex; /* arrange links in a row */
+
+    align-items: center;
+
+    gap: 15px; /* spacing between links */
+}
+
+/* header links */
+.nav-right a{
+
+    background-color: #555; /* gray background */
+
+    color: white; /* white text */
+
+    padding: 10px 18px; /* inner spacing */
+
+    border-radius: 5px; /* rounded corners */
+
+    text-decoration: none; /* remove underline */
+
+    transition: 0.3s; /* smooth hover effect */
+}
+
+/* hover effect for links */
+.nav-right a:hover{
+
+    background-color: #333; /* darker on hover */
+}
+
+/* username text */
+.nav-right span{
+
+    font-weight: bold;
+
+    color: #333;
+}
+
+/* logo image */
+.logo img {
+    height: 50px; /* logo size */
+}
+
+/* "shop" button */
+.shop-btn {
+    background-color: #555; /* gray background */
+    color: white; /* white text */
+    padding: 10px 20px; /* spacing */
+    text-decoration: none; /* remove underline */
+    border-radius: 5px; /* rounded corners */
+}
+
+/* ================= HERO SECTION ================= */
+
+.hero {
+    height: 500px; /* section height */
+    display: flex; /* center content */
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-image: url('jake-gard-CetB-bTDBtY-unsplash.jpeg');
+    background-size: cover;
+    background-position: center;
+}
+
+/* hero heading */
+.hero-content h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+    color: white;
+}
+
+/* hero paragraph */
+.hero-content p {
+    color: gray;
+    margin-bottom: 20px;
+}
+
+/* text shadow for readability */
+.hero h1,
+.hero p{
+
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.7);
+
+}
+
+/* call-to-action button */
+.cta-btn {
+    background-color: #555;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* ================= HOW IT WORKS SECTION ================= */
+
+.how {
+    padding: 50px;
+    text-align: center;
+}
+
+/* steps grid container */
+.steps {
+    display: grid; /* grid layout */
+    grid-template-columns: repeat(3, 1fr); /* 3 columns */
+    gap: 20px; /* spacing between items */
+}
+
+/* single step block */
+.step {
+    padding: 20px;
+}
+
+/* ================= ICONS ================= */
+
+.icon{
+
+    font-size: 60px; /* icon size */
+
+    color: #555; /* icon color */
+
+    margin-bottom: 15px; /* spacing below icon */
+
+    transition: 0.3s; /* smooth animation */
+}
+
+/* icon hover effect */
+.step:hover .icon{
+
+    transform: scale(1.2); /* enlarge icon */
+
+    color: black;
+}
+
+/* main content container */
+.container {
+    padding: 40px;
+}
+
+/* product grid */
+.products {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* product card */
+.card {
+    border: 1px solid #ccc;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+/* bottom section of card */
+.bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* global button style */
+button {
+    background-color: #555;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+}
+
+/* plus/minus button group */
+.button-plusminus{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+/* remove default form margin */
+.button-plusminus form{
+    margin: 0;
+}
+
+/* order form container */
+.order-form{
+    width: 400px;
+    margin:60px auto;
+    margin-left: 40px;
+    background:white;
+    padding-top: 10px;
+    padding-left:10px;
+    padding-bottom: 40px;
+    padding-right: 40px;
+    border-radius:10px;
+    border: 1px solid #ccc;
+    text-align: center;
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+
+    padding: 10px;
+
+    width: 100%;
+
+    background-color: #555;
+
+    text-align: center;
+
+    color: white;
+}
+
+/* =========================================
+   MOBILE VERSION
+========================================= */
+@media (max-width: 768px){
+
+    /* prevent horizontal scrolling */
+    body{
+
+        overflow-x: hidden;
+    }
+
+    /* header layout for mobile */
+    .header{
+
+        flex-direction: column; /* stack items vertically */
+
+        gap: 15px;
+
+        padding: 15px;
+    }
+
+    /* navigation on mobile */
+    .nav-right{
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+
+        gap: 10px;
+    }
+
+    /* mobile buttons */
+    .nav-right a{
+
+        padding: 8px 14px;
+
+        font-size: 14px;
+    }
+
+    /* smaller logo */
+    .logo img{
+
+        height: 40px;
+    }
+
+    /* hero section mobile */
+    .hero{
+
+        height: 400px;
+
+        padding: 20px;
+    }
+
+    /* hero title mobile */
+    .hero-content h1{
+
+        font-size: 32px;
+
+        line-height: 1.2;
+    }
+
+    /* hero text mobile */
+    .hero-content p{
+
+        font-size: 16px;
+    }
+
+    /* CTA button spacing */
+    .cta-btn{
+
+        display: inline-block;
+
+        margin-top: 10px;
+    }
+
+    /* how section mobile */
+    .how{
+
+        padding: 30px 20px;
+    }
+
+    /* single column layout */
+    .steps{
+
+        grid-template-columns: 1fr;
+
+        gap: 10px;
+    }
+
+    /* smaller step padding */
+    .step{
+
+        padding: 10px;
+    }
+
+    /* smaller icons */
+    .icon{
+
+        font-size: 45px;
+    }
+
+    /* container padding mobile */
+    .container{
+
+        padding: 20px;
+    }
+
+    /* products single column */
+    .products{
+
+        grid-template-columns: 1fr;
+    }
+
+    /* card spacing */
+    .card{
+
+        padding: 15px;
+    }
+
+    /* bottom layout mobile */
+    .bottom{
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 15px;
+    }
+
+    /* full width button */
+    .bottom button{
+
+        width: 100%;
+    }
+
+    /* plus/minus buttons wrap */
+    .button-plusminus{
+
+        flex-wrap: wrap;
+
+        gap: 10px;
+    }
+
+    /* each form takes full width */
+    .button-plusminus form{
+
+        flex: 1;
+    }
+
+    /* buttons full width */
+    .button-plusminus button{
+
+        width: 100%;
+    }
+
+    /* order form mobile */
+    .order-form{
+
+        width: 100%;
+
+        margin: 20px 0;
+
+        padding: 20px;
+
+        box-sizing: border-box;
+    }
+
+    /* input fields mobile */
+    .order-form input{
+
+        width: 100%;
+
+        box-sizing: border-box;
+
+        margin-bottom: 10px;
+    }
+
+    /* footer mobile */
+    footer{
+
+        padding: 20px;
+
+        font-size: 14px;
+    }
+
+}
